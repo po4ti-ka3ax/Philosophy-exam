@@ -1,9 +1,9 @@
 import type { Session, Settings, Stats } from '../types';
 
 const KEYS = {
-  session: 'philo-exam.session.v1',
-  stats: 'philo-exam.stats.v1',
-  settings: 'philo-exam.settings.v1',
+  session: 'philo-exam.session.v2',
+  stats: 'philo-exam.stats.v2',
+  settings: 'philo-exam.settings.v2',
 } as const;
 
 function read<T>(key: string, fallback: T): T {
