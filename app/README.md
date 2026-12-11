@@ -1,6 +1,6 @@
 # Философия — подготовка к экзамену
 
-Тренажёр для подготовки к экзамену по философии: 726 проверенных вопросов без дублей, 22 темы.
+Тренажёр для подготовки к экзамену по философии: 130 вопросов из файла «Тесты на экзамен», 9 тем.
 Vite + React + TypeScript + Tailwind CSS. Бэкенд не нужен: прогресс хранится в `localStorage` браузера.
 
 ## Возможности
@@ -26,7 +26,7 @@ app/
 ├── tailwind.config.js / postcss.config.js
 ├── tsconfig.json
 ├── public/favicon.svg
-├── scripts/sync-questions.mjs # пересобирает src/data/questions.json из ../philosophy_questions.json
+├── scripts/sync-questions.mjs # пересобирает src/data/questions.json из ../exam_questions.json
 └── src/
     ├── main.tsx               # точка входа
     ├── App.tsx                # экраны (главная / тест / итоги) и состояние
@@ -85,7 +85,7 @@ npx vercel --prod
 
 ## Обновление банка вопросов
 
-Если вы изменили `philosophy_questions.json` (лежит рядом с папкой `app`):
+Если вы изменили `exam_questions.json` (лежит рядом с папкой `app`):
 
 ```powershell
 node scripts/sync-questions.mjs
